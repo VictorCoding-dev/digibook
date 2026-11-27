@@ -2,6 +2,9 @@
 
 **Tudo em um só lugar:** edital, videoaulas, resumos e jogo da memória de cada matéria.
 
+<img width="1652" height="837" alt="Captura de Tela (150)" src="https://github.com/user-attachments/assets/b7c05bf1-40c5-4b89-9497-fc39f3e1bf67" />
+
+
 🔗 **Demo online (GitHub Pages):** https://victorcoding-dev.github.io/digibook/ (Versão 1.0)
 📦 **Repositório:** https://github.com/VictorCoding-dev/digibook
 
