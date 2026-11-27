@@ -137,7 +137,7 @@ function vHome(){
   '<div class="art" aria-hidden="true"><div class="t t1"><small>EDITAL</small><i style="--c:var(--orange)">1 · Português</i><i style="--c:var(--yellow)">2 · Matemática</i><i style="--c:var(--lime)">3 · Direito</i><i style="--c:var(--sky)">4 · Informática</i></div>'+
   '<div class="t t2"><b>RESUMO</b><div class="ln"></div><div class="ln"></div><div class="play">'+I.play+'</div></div>'+
   '<div class="t t3"><span style="--c:var(--sky)">?</span><span style="--c:var(--yellow)">A</span><span style="--c:var(--pink)">A</span><span style="--c:var(--sky)">?</span></div></div>'+
-  '</div></section><div class="band"><div class="w"><b>Desenvolvido por: Victor Lopes</b><div class="sq sq2" aria-hidden="true">'+SQ+'</div></div></div>';
+  '</div></section><div class="band"><div class="w"><b>Desenvolvido por: Victor Lopes v1.0</b><div class="sq sq2" aria-hidden="true">'+SQ+'</div></div></div>';
 }
 function vLivros(){
   const cards=S.books.map((b,i)=>{const {n,d}=counts(b);const p=n?Math.round(d/n*100):0;
