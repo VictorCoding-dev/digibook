@@ -57,6 +57,9 @@ svg{display:block}
 
 /* ============ LANDING ============ */
 body[data-v=home]{--bg:var(--beige);--fg:#1d1f33}
+body[data-v=home] #app{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+body[data-v=home] .view{flex:1;display:flex;flex-direction:column}
+body[data-v=home] .band{margin-top:auto}
 .hero{position:relative;overflow:hidden}
 .hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center;padding-block:28px 56px;position:relative;z-index:1}
 .logo{display:inline-flex;align-items:center;gap:10px;background:#ffe10a;border-radius:999px;padding:8px 22px 8px 14px;font:800 1.4rem var(--f-display);color:#7a6cf0;letter-spacing:.03em}
@@ -283,7 +286,8 @@ body[data-v=memoria]{--bg:var(--teal);--fg:#0f1226}
 /* ============ Responsivo ============ */
 @media(max-width:860px){
   .hero .w{grid-template-columns:1fr}
-  .art{max-width:420px}
+  .hero .w{gap:20px;padding-block:24px 40px}
+  .art{max-width:400px}
   .tgrid{grid-template-columns:1fr}
   .left{border-right:0;border-bottom:3px solid var(--paper)}
   .stage,.vbar{padding-right:0}
@@ -297,4 +301,25 @@ body[data-v=memoria]{--bg:var(--teal);--fg:#0f1226}
   .pill{justify-content:flex-start;text-align:left}
 }
 @media(max-width:420px){.books{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.cover h3{font-size:.9rem}}
+@media(max-width:600px){
+  .hero .w{gap:14px;padding-block:18px 28px}
+  .logo{gap:8px;padding:6px 16px 6px 10px;font-size:clamp(1rem,4.7vw,1.2rem)}
+  .logo svg{width:clamp(32px,9vw,38px);height:clamp(32px,9vw,38px)}
+  .hero h1{font-size:clamp(2rem,9.5vw,2.7rem);margin-top:20px}
+  .hero p{font-size:1rem;margin-top:14px}
+  .cta{gap:10px;margin-top:22px;padding:5px 5px 5px 20px;font-size:1.05rem}
+  .cta i{width:52px;height:52px}
+  .art{max-width:360px;aspect-ratio:1.18/1}
+  .art .t{border-radius:20px;padding:14px}
+  .art .t1 small{font-size:.65rem;margin-bottom:8px}
+  .art .t1 i{margin-top:7px;padding:5px 10px;font-size:.8rem}
+  .art .t2 b{font-size:.75rem}
+  .art .t2 .ln{margin-top:10px}
+  .art .t2 .play{width:40px;height:40px;margin-top:10px}
+  .art .t3{gap:6px}
+  .art .t3 span{border-radius:12px}
+  .band .w{padding-block:16px}
+  .band b{position:relative;z-index:1;font-size:.88rem}
+  .band .sq2{display:none}
+}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0ms!important;transition-duration:.01ms!important}}
