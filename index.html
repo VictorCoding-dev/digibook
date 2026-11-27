@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="claude:viewport-fit-sides" content="cover">
+  <title>DigiBook</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Unbounded:wght@300;500;800&display=swap">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="app"></div>
+  <div id="modal" hidden></div>
+  <div id="toasts" aria-live="polite"></div>
+  <input type="file" id="fEdital" accept="application/pdf,.pdf" hidden>
+  <input type="file" id="fVideo" accept="video/*" hidden>
+
+  <script src="./app.js"></script>
+  <script src="./edital-parser.js"></script>
+</body>
+</html>
