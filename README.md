@@ -6,7 +6,7 @@
 
 <img width="1779" height="840" alt="Capa 2 digibook" src="https://github.com/user-attachments/assets/37c700f2-62f9-4e34-a16c-95745f570688" />
 
-🔗 **Demo online (GitHub Pages):** https://victorcoding-dev.github.io/digibook/ (Versão 1.0)
+🔗 **Demo online (GitHub Pages):** https://victorcoding-dev.github.io/digibook/ (Versão 2.0)
 📦 **Repositório:** https://github.com/VictorCoding-dev/digibook
 
 ---
