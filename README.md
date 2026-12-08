@@ -2,8 +2,9 @@
 
 **Tudo em um só lugar:** edital, videoaulas, resumos e jogo da memória de cada matéria.
 
-<img width="1652" height="837" alt="Captura de Tela (150)" src="https://github.com/user-attachments/assets/b7c05bf1-40c5-4b89-9497-fc39f3e1bf67" />
+<img width="1801" height="856" alt="Capa 1 digibook" src="https://github.com/user-attachments/assets/7cb321d8-6d11-443d-83bf-ca84baec9c7d" />
 
+<img width="1779" height="840" alt="Capa 2 digibook" src="https://github.com/user-attachments/assets/37c700f2-62f9-4e34-a16c-95745f570688" />
 
 🔗 **Demo online (GitHub Pages):** https://victorcoding-dev.github.io/digibook/ (Versão 1.0)
 📦 **Repositório:** https://github.com/VictorCoding-dev/digibook
@@ -32,14 +33,4 @@ Toda a persistência de dados ocorre localmente no navegador do usuário por mei
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/VictorCoding-dev/digibook.git
-   ```
-2. Abra a pasta do projeto no **VS Code**.
-3. Execute o projeto (com a extensão **Live Server**) e abra o `index.html` no navegador.
-
----
-
-## Notas de Uso
-
-- Como os dados ficam salvos no navegador de cada dispositivo, o que você cria no computador não sincroniza automaticamente com o tablet a menos que exporte/importe os dados manualmente.
-- Caso o site receber alguma atualização e o dispositivo ainda exiba a versão antiga, basta forçar o recarregamento ou limpar o cache do site no navegador.
+   git clone [https://github.com/VictorCoding-dev/digibook.git](https://github.com/VictorCoding-dev/digibook.git)
