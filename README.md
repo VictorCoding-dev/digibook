@@ -1,6 +1,6 @@
 # DigiBook
 
-**Tudo em um só lugar:** edital, videoaulas, resumos e jogo da memória de cada matéria.
+**Tudo em um só lugar:** edital, videoaulas, resumos e FlashCards de cada matéria.
 
 <img width="1801" height="856" alt="Capa 1 digibook" src="https://github.com/user-attachments/assets/7cb321d8-6d11-443d-83bf-ca84baec9c7d" />
 
